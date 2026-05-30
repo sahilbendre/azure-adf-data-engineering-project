@@ -1,0 +1,17 @@
+{
+    "name": "[concat(parameters('factoryName'), '/storagedatalake')]",
+    "type": "Microsoft.DataFactory/factories/linkedServices",
+    "apiVersion": "2018-06-01",
+    "properties": {
+        "annotations": [],
+        "type": "AzureBlobFS",
+        "typeProperties": {
+            "url": "[parameters('storagedatalake_properties_typeProperties_url')]",
+            "accountKey": {
+                "type": "SecureString",
+                "value": "[parameters('storagedatalake_accountKey')]"
+            }
+        }
+    },
+    "dependsOn": []
+}

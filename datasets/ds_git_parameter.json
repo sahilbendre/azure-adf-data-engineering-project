@@ -1,0 +1,37 @@
+{
+    "name": "[concat(parameters('factoryName'), '/ds_git_parameter')]",
+    "type": "Microsoft.DataFactory/factories/datasets",
+    "apiVersion": "2018-06-01",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "storagedatalake",
+            "type": "LinkedServiceReference"
+        },
+        "annotations": [],
+        "type": "Json",
+        "typeProperties": {
+            "location": {
+                "type": "AzureBlobFSLocation",
+                "fileName": "git.json",
+                "fileSystem": "parameters"
+            }
+        },
+        "schema": {
+            "type": "object",
+            "properties": {
+                "p_rel_url": {
+                    "type": "string"
+                },
+                "p_sink_folder": {
+                    "type": "string"
+                },
+                "p_sink_filename": {
+                    "type": "string"
+                }
+            }
+        }
+    },
+    "dependsOn": [
+        "[concat(variables('factoryId'), '/linkedServices/storagedatalake')]"
+    ]
+}

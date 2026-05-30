@@ -1,0 +1,15 @@
+{
+    "name": "[concat(parameters('factoryName'), '/df_http')]",
+    "type": "Microsoft.DataFactory/factories/linkedServices",
+    "apiVersion": "2018-06-01",
+    "properties": {
+        "annotations": [],
+        "type": "HttpServer",
+        "typeProperties": {
+            "url": "[parameters('df_http_properties_typeProperties_url')]",
+            "enableServerCertificateValidation": true,
+            "authenticationType": "Anonymous"
+        }
+    },
+    "dependsOn": []
+}
