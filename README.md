@@ -164,17 +164,12 @@ GROUP BY customer_id;
 
 ![Pipeline](screenshots/pipeline.png)
 
----
-
-## Pipeline Trigger
-
-![Trigger](screenshots/trigger.png)
 
 ---
 
 ## Power BI Dashboard
 
-![Dashboard](screenshots/dashboard.png)
+![Dashboard](screenshots/Screenshot 2026-05-29 232005.png)
 
 ---
 
