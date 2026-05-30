@@ -1,5 +1,3 @@
-chatgpt link https://chatgpt.com/share/6a19f4b0-6434-8322-b1d1-55456795b843 
-
 # Azure Data Engineering Project using Azure Data Factory
 
 ## Project Overview
@@ -186,41 +184,6 @@ GROUP BY customer_id;
 
 ---
 
-## Steps
-
-1. Clone the repository
-
-```bash
-git clone https://github.com/yourusername/azure-adf-data-engineering-project.git
-```
-
-2. Import ARM templates into Azure Data Factory
-
-3. Configure linked services
-
-4. Upload source data into Data Lake
-
-5. Trigger ADF pipeline
-
-6. Run Databricks notebooks
-
-7. Load transformed data into SQL Database
-
-8. Connect Power BI dashboard
-
----
-
-# Future Improvements
-
-- CI/CD integration using GitHub Actions
-- Real-time streaming with Kafka
-- Delta Lake implementation
-- Monitoring and alerting
-- Data quality validation
-- Incremental pipeline optimization
-
----
-
 # Learning Outcomes
 
 This project helped in understanding:
@@ -234,17 +197,3 @@ This project helped in understanding:
 - Pipeline automation
 - GitHub project management
 
----
-
-# Author
-
-## Your Name
-
-- GitHub: https://github.com/yourusername
-- LinkedIn: https://linkedin.com/in/yourprofile
-
----
-
-# License
-
-This project is for educational and portfolio purposes.
