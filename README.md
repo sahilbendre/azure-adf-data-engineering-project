@@ -158,11 +158,6 @@ GROUP BY customer_id;
 
 # Screenshots
 
-## Azure Data Factory Pipeline
-
-![Pipeline](screenshots/pipeline.png)
-
-
 ---
 
 ## Power BI Dashboard
